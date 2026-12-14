@@ -5,7 +5,7 @@ import { NewUserPage } from "../../pages/NewUserPage";
 
 test.use({ storageState: "./authentication/.auth/auth3.json" });
 
-test("Edit last order site 3", { tag: ['@ui', '@smoke'] }, async ({ page, newLoginPage, newLandingPage }: any) => {
+test("Edit last order site 3", { tag: ['@UI', '@smoke'] }, async ({ page, newLoginPage, newLandingPage }: any) => {
    //test.setTimeout(200000)
    await newLoginPage.gotoSiteLinkTwo();
    await page.locator('[data-test="nav-menu"]').click();

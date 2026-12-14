@@ -17,7 +17,7 @@ dotenv.config({
  * See https://playwright.dev/docs/test-configuration.
  */
 export default defineConfig({
-  testDir: './tests/ui-test',
+  testDir: './tests/',
   /* Run tests in files in parallel */
   fullyParallel: true,
   /* Fail the build on CI if you accidentally left test.only in the source code. */
@@ -49,6 +49,7 @@ export default defineConfig({
 
   /* Configure projects for major browsers */
   projects: [
+
     {
       name: "setup",
       testMatch: /.*\.setup\.ts/,
@@ -57,7 +58,8 @@ export default defineConfig({
 
     {
       dependencies: ['setup'],
-      name: 'ui-tests-chrome',
+      testDir: './tests/ui-test',
+      name: 'chromium',
       use: {
         ...devices['Desktop Chrome'],
         storageState: './authentication/.auth/auth.json'
@@ -67,7 +69,8 @@ export default defineConfig({
 
     {
       dependencies: ['setup'],
-      name: 'ui-tests-firefox',
+      testDir: './tests/ui-test',
+      name: 'firefox',
       use: {
         ...devices['Desktop Firefox'],
         storageState: './authentication/.auth/auth.json'
@@ -77,14 +80,15 @@ export default defineConfig({
 
     {
       dependencies: ['setup'],
-      name: 'ui-tests-webkit',
+      testDir: './tests/ui-test',
+      name: 'webkit',
       use: {
         ...devices['Desktop Safari'],
         storageState: './authentication/.auth/auth.json'
       },
 
     },
-    {
+        {
       name: 'api-tests',
       testDir: './tests/api-test',
       use: {

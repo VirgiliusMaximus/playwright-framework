@@ -4,7 +4,7 @@ import restfulDevApiData from '../../data/api-data/restful-dev-api-data.json';
 
 
 test('API testing GET private collection ', {
-    tag: ['@API', '@UAT'],
+    tag: ['@API'],
     annotation: [
         {
             type: 'Test Case link 7',
@@ -29,7 +29,7 @@ test('API testing GET private collection ', {
 
 
 test('API testing POST Login with privatedata', {
-    tag: ['@API', '@UAT'],
+    tag: ['@API'],
     annotation: [
         {
             type: 'Test Case link 8',
@@ -60,7 +60,7 @@ test('API testing POST Login with privatedata', {
 });
 
 test('API testing POST/DELETE new private collection', {
-    tag: ['@API', '@UAT'],
+    tag: ['@API'],
     annotation: [
         {
             type: 'Test Case link 9',
@@ -106,7 +106,7 @@ test('API testing POST/DELETE new private collection', {
 });
 
 test('API testing POST/PUT/PATCH new private collection', {
-    tag: ['@API', '@UAT'],
+    tag: ['@API'],
     annotation: [
         {
             type: 'Test Case link 10',
@@ -166,7 +166,7 @@ test('API testing POST/PUT/PATCH new private collection', {
 });
 
 test('API testing GET public objects ', {
-    tag: ['@API', '@UAT'],
+    tag: ['@API'],
     annotation: [
         {
             type: 'Test Case link 11',
@@ -186,7 +186,7 @@ test('API testing GET public objects ', {
 });
 
 test('API testing POST/PUT/PATCH public objects ', {
-    tag: ['@API', '@UAT'],
+    tag: ['@API'],
     annotation: [
         {
             type: 'Test Case link 12',

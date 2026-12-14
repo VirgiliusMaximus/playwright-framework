@@ -2,7 +2,7 @@ import { Dialog, expect } from "@playwright/test";
 import { test } from "../../fixtures/common-fixture";
 
 
-test("Global setup for auto login OrangeHRM site", { tag: ['@ui'] }, async ({ page, loginPage, commonUtils, dashboardPage }) => {
+test("Global setup for auto login OrangeHRM site", { tag: ['@setup', '@UI'] }, async ({ page, loginPage, commonUtils, dashboardPage }) => {
     test.setTimeout(150000);
     const decrepteU = commonUtils.decryptData(process.env.USER_NAME!);
     const decreptedP = commonUtils.decryptData(process.env.PASSWORD!);
@@ -13,7 +13,7 @@ test("Global setup for auto login OrangeHRM site", { tag: ['@ui'] }, async ({ pa
     await page.context().storageState({ path: "./authentication/.auth/auth.json" });
 })
 
-test("Global setup for auto login AutomationExercise site", { tag: ['@ui'] }, async ({ page, newSignupLoginPage, commonUtils, newUserLandingPage }) => {
+test("Global setup for auto login AutomationExercise site", { tag: ['@setup', '@UI'] }, async ({ page, newSignupLoginPage, commonUtils, newUserLandingPage }) => {
     test.setTimeout(70000);
     const decriptedPassword = commonUtils.decryptData(process.env.AUTOMATION_EXERCISE_PASSWORD!);
     const decriptedEmail = commonUtils.decryptData(process.env.AUTOMATION_EXERCISE_EMAIL!);
@@ -26,7 +26,7 @@ test("Global setup for auto login AutomationExercise site", { tag: ['@ui'] }, as
 
 })
 
-test("Global setup for auto login Practicesoftwaretesting site", { tag: ['@ui'] }, async ({ page, newLandingPage, newLoginPage, commonUtils, }) => {
+test("Global setup for auto login Practicesoftwaretesting site", { tag: ['@setup', '@UI'] }, async ({ page, newLandingPage, newLoginPage, commonUtils, }) => {
     test.setTimeout(70000);
     const decriptedPassword = commonUtils.decryptData(process.env.PRODUCTION_PASSWORD!);
     const decriptedEmail = commonUtils.decryptData(process.env.PRODUCTION_EMAIL!);
