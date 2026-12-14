@@ -4,7 +4,7 @@ import dbData from '../../data/db_data/login-module-data.json';
 
 
 
-test('Connect to postgres database using credentials', async ({ page, commonUtils }) => {
+test('Connect to postgres database using credentials', { tag: ['@DB'] }, async ({ page, commonUtils }) => {
     const decriptedPass = commonUtils.decryptData(process.env.DB_PASSWORD!);
     const decriptedHost = commonUtils.decryptData(process.env.DB_HOST!);
     const decriptedPort = commonUtils.decryptData(process.env.DB_PORT!);
@@ -55,7 +55,7 @@ test('Connect to postgres database using credentials', async ({ page, commonUtil
     }
 });
 
-test('Connect to appdb database using credentials', async ({ page, commonUtils }) => {
+test('Connect to appdb database using credentials', { tag: ['@DB'] }, async ({ page, commonUtils }) => {
     const decriptedPass = commonUtils.decryptData(process.env.DB_PASSWORD!);
     const decriptedHost = commonUtils.decryptData(process.env.DB_HOST!);
     const decriptedPort = commonUtils.decryptData(process.env.DB_PORT!);

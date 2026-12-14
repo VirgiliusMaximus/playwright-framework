@@ -6,7 +6,7 @@ var bookingIdPost: number = 7;
 
 
 test('Restful Booker API - verify if user is able to fetch booking IDs', {
-    tag: ['@API', '@UAT'],
+    tag: ['@API'],
     annotation: [
         {
             type: 'Test Case link 1',
@@ -27,7 +27,7 @@ test('Restful Booker API - verify if user is able to fetch booking IDs', {
 });
 
 test('Restful Booker API(INTENTIONAL FAIL TC)- compare first name', {
-    tag: ['@API', '@UAT'],
+    tag: ['@API'],
     annotation: [
         {
             type: 'Test Case link 2',
@@ -51,7 +51,7 @@ test('Restful Booker API(INTENTIONAL FAIL TC)- compare first name', {
 });
 
 test('Restful Booker API POST - verify if user is able to POST', {
-    tag: ['@API', '@UAT'],
+    tag: ['@API'],
     annotation: [
         {
             type: 'Test Case link 3',
@@ -80,7 +80,7 @@ test('Restful Booker API POST - verify if user is able to POST', {
 });
 
 test('Restful Booker API PUT- verify if user is able to PUT', {
-    tag: ['@API', '@UAT'],
+    tag: ['@API'],
     annotation: [
         {
             type: 'Test Case link 4',
@@ -109,7 +109,7 @@ test('Restful Booker API PUT- verify if user is able to PUT', {
 });
 
 test('Restful Booker API PUT - verify if user is able to PUT with token', {
-    tag: ['@API', '@UAT'],
+    tag: ['@API'],
     annotation: [
         {
             type: 'Test Case link 4-1',
@@ -134,7 +134,7 @@ test('Restful Booker API PUT - verify if user is able to PUT with token', {
 });
 
 test('Restful Booker API PATCH - verify if user is able to PATCH with token', {
-    tag: ['@API', '@UAT'],
+    tag: ['@API'],
     annotation: [
         {
             type: 'Test Case link 5',
@@ -159,7 +159,7 @@ test('Restful Booker API PATCH - verify if user is able to PATCH with token', {
 });
 
 test('Restful Booker API DELETE - verify if user is able to DELETE with token', {
-    tag: ['@API', '@UAT'],
+    tag: ['@API'],
     annotation: [
         {
             type: 'Test Case link 6',

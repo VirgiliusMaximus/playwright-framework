@@ -5,7 +5,7 @@ import { NewUserPage } from "../../pages/NewUserPage";
 
 test.use({ storageState: "./authentication/.auth/auth2.json" });
 
-test("Add item to cart", { tag: ['@ui', '@smoke'] }, async ({ page, newSignupLoginPage }: any) => {
+test("Add item to cart", { tag: ['@UI'] }, async ({ page, newSignupLoginPage }: any) => {
   test.slow();
   await newSignupLoginPage.gotoNewSiteLink();
   await page.getByRole('link', { name: ' Products' ,timeout: 90000 }).click();
