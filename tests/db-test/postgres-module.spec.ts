@@ -2,10 +2,7 @@ import { Client } from 'pg';
 import { test, expect } from '../../fixtures/hooks-fixture';
 import dbData from '../../data/db_data/login-module-data.json';
 
-test.use({
-    ignoreHTTPSErrors: true,
-    bypassCSP: true
-});
+
 
 test('Connect to postgres database using credentials', async ({ page, commonUtils }) => {
     const decriptedPass = commonUtils.decryptData(process.env.DB_PASSWORD!);
