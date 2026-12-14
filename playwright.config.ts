@@ -57,7 +57,7 @@ export default defineConfig({
 
     {
       dependencies: ['setup'],
-      name: 'chromium',
+      name: 'ui-tests-chrome',
       use: {
         ...devices['Desktop Chrome'],
         storageState: './authentication/.auth/auth.json'
@@ -67,7 +67,7 @@ export default defineConfig({
 
     {
       dependencies: ['setup'],
-      name: 'firefox',
+      name: 'ui-tests-firefox',
       use: {
         ...devices['Desktop Firefox'],
         storageState: './authentication/.auth/auth.json'
@@ -77,7 +77,7 @@ export default defineConfig({
 
     {
       dependencies: ['setup'],
-      name: 'webkit',
+      name: 'ui-tests-webkit',
       use: {
         ...devices['Desktop Safari'],
         storageState: './authentication/.auth/auth.json'
